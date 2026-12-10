@@ -74,8 +74,7 @@ those revised main-text models:
 
 The exact upstream construction of `time_r` and the original matched
 real/surrogate movie pair is not recovered by these functions. Supply the
-archived inputs used for the paper. The pooled surrogate F-test is included
-because the current manuscript retains that historical result.
+archived inputs used for the paper. The pooled surrogate F-test is historical only. Current ED4a uses the temporal-phase descriptive replacement documented in AMENDMENT.md; current ED4e uses the participant-paired rest_surrogate_metrics workflow.
 
 ## Behaviour
 

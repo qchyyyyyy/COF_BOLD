@@ -1,6 +1,7 @@
 {
-  "release": "project01-code-20261125-v2",
-  "scope": "Adopted manuscript computation and statistics",
+  "release": "project01-code-v2.1.1-plosbiology-20261210",
+  "base_public_commit": "cbda96703a84c19d74606dcc069dcd1ff2801e9f",
+  "scope": "Current default-branch manuscript code; public metadata aligned to the author-revised submission; historical limits retained.",
   "licences": "Author MIT; separately licensed dependencies under third_party",
   "files": [
     {
@@ -89,6 +90,26 @@
       "sha256": "8116141f0e3200751cd24cd2d0c0f9319abd2333840ed0041764d54f404c8ac1"
     },
     {
+      "path": "analysis/extended_data/__init__.py",
+      "bytes": 76,
+      "sha256": "64f596a999998fee04443ce8aca137fcb094bcd8a14b551250a024b8e454f1d0"
+    },
+    {
+      "path": "analysis/extended_data/method_maps.py",
+      "bytes": 3936,
+      "sha256": "5ece9cf93690eb583374bf4e1e2053a656c2b8941268535efe76d78b546cb3e7"
+    },
+    {
+      "path": "analysis/extended_data/reward.py",
+      "bytes": 3787,
+      "sha256": "faa628d4d6976d8da7e7c440dc6672652d11f85ad235999f554585959e940218"
+    },
+    {
+      "path": "analysis/extended_data/reward_core.py",
+      "bytes": 1525,
+      "sha256": "0a7fee2c221e0f84a02a7362199989a91ee520cfea8ae2251468c5dd9a08b50f"
+    },
+    {
       "path": "analysis/meg/__init__.py",
       "bytes": 54,
       "sha256": "0af2a74be31de195482c4a87f4abf4d5c3656b2f471cdde0636c13bdd43499af"
@@ -165,8 +186,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 990,
-      "sha256": "c98f1bf89032feffe03871a86e66bb0015d07b4876f27686f933d4ea8d4dd941"
+      "bytes": 1096,
+      "sha256": "8e34d3b26f0fbf33a3358cb9990151da1f85cf1da3a83ec30fa1b168e76eea28"
     },
     {
       "path": "configs/analysis/behaviour_features.json",
@@ -264,6 +285,31 @@
       "sha256": "80743cd75892f1431082d896f8311b161efda03aec9f0abca2b99d0822633299"
     },
     {
+      "path": "configs/extended_data/ed4a.example.json",
+      "bytes": 377,
+      "sha256": "dd5ce2124cb8e74de53263401c9c49a2794df6f099fdf616e6163c36e83b7617"
+    },
+    {
+      "path": "configs/extended_data/ed4e.example.json",
+      "bytes": 446,
+      "sha256": "3c837014c097ba8fc6177c6821c934c431b110e083110ca4c0500302b2fad2b1"
+    },
+    {
+      "path": "configs/extended_data/ed7f.example.json",
+      "bytes": 366,
+      "sha256": "081c6f504747f7ac7ab38422dfbaa1872d83cbfcb14be13c8c42abb3d4e3e01e"
+    },
+    {
+      "path": "configs/extended_data/ed7f_participant.example.json",
+      "bytes": 477,
+      "sha256": "17c7e32df9778ad2a5c44d72461ebebd2928bb013f6c2af2cdf2800ad400fdd3"
+    },
+    {
+      "path": "configs/extended_data/ed9.example.json",
+      "bytes": 303,
+      "sha256": "74f64c121f56d62db7b7768567bdf73559b4331f647d420442ad90937536da5c"
+    },
+    {
       "path": "configs/extended_data/surrogates.example.json",
       "bytes": 309,
       "sha256": "59643cce8577143086b9c3285d05fb00e4b2d52f3593b9226eb64704abb83e4f"
@@ -329,14 +375,29 @@
       "sha256": "dd042bb156883e697721cb7d70a180de65a2d0bbe1ccf2b9a60bff7b3ee7353d"
     },
     {
+      "path": "docs/AMENDMENT.md",
+      "bytes": 6543,
+      "sha256": "536ac9d2ac544f6b6b7f8843984fcd7cd0f564300558993bbdec10aed731e859"
+    },
+    {
+      "path": "docs/AMENDMENT_SOURCE_PROVENANCE.json",
+      "bytes": 4354,
+      "sha256": "64e5e8948f55ee49d1e2984c1af8d5a4bbfaf8e9da140884ea7b7d8ac2ff39db"
+    },
+    {
       "path": "docs/CLINICAL.md",
-      "bytes": 5368,
-      "sha256": "6b52b0d8c85a3584fa4764ef6965957a0ca1a0566791f401eed8a923ccbb0353"
+      "bytes": 5284,
+      "sha256": "1c8c01a83acfd76a67212309f98496eb4d270005f6931f35e82331073d875418"
     },
     {
       "path": "docs/COMPUTATION.md",
-      "bytes": 12860,
-      "sha256": "b0bf7c7d58628ef611883f0ba966387cba4ea5ba9091aba5e9e64d57505ed126"
+      "bytes": 12968,
+      "sha256": "ecc99c3724ab34da7015d052b5186ac86f13f30a6f7c0a94d5fb85bc223277d4"
+    },
+    {
+      "path": "docs/CURRENT_SUBMISSION.json",
+      "bytes": 1252,
+      "sha256": "4a93311a66f7493c28bc0f3f1c9cb3f8ca4101174db0020c073a053cd0b9516b"
     },
     {
       "path": "docs/DATA.md",
@@ -349,9 +410,14 @@
       "sha256": "104e615ed8bbc895086eb6f677085386717d03f18e720d40a1e701bfb736c7e4"
     },
     {
+      "path": "docs/FIGURE_MAP.json",
+      "bytes": 9565,
+      "sha256": "0a5ec5dda4beaf3e5b50e381f5d47f205aa98310ce3b7f5925c3762bdfd8ca9a"
+    },
+    {
       "path": "docs/MANUSCRIPT_MAP.md",
-      "bytes": 2277,
-      "sha256": "5c138c60d736bd57967ad04ed78b81c30780aeb5319c816623af9f27f1a9bcc9"
+      "bytes": 6844,
+      "sha256": "62e410bd7d207cf64e28da8091abc53daf3c5ac199f1071da5251a7419e97436"
     },
     {
       "path": "docs/SOURCE_PROVENANCE.json",
@@ -360,8 +426,8 @@
     },
     {
       "path": "docs/STATISTICS.md",
-      "bytes": 9095,
-      "sha256": "2d3345e93f4329aead0523d61fb3ce09d5a9ca934e07c24ebe2d5fa13e7e8e92"
+      "bytes": 9412,
+      "sha256": "1bddb61f6c0e212b754080f28a1ee9dc67f49dbd3c90030cc9487801272fc4d9"
     },
     {
       "path": "docs/TEST_ENVIRONMENT.json",
@@ -369,9 +435,24 @@
       "sha256": "83f5e6d65c6e3da435b7b61e7688b2d1487fee67e634d8ffe37164e51edb89e8"
     },
     {
+      "path": "docs/TEST_ENVIRONMENT_AMENDMENT.json",
+      "bytes": 456,
+      "sha256": "e8fe51faad35782d317c1ebd94a403bb3e0f72e232fa72166f78816fab5fbbb0"
+    },
+    {
       "path": "docs/VERIFICATION.md",
-      "bytes": 3834,
-      "sha256": "f618a10bbff52570e9c173cb98f3438474b9cf8ef6638ace4a68d9dcb6593417"
+      "bytes": 4193,
+      "sha256": "1870a6cf5717009181122fa4fb6604c44c384ce201112d8e8d22ae5248d61ad7"
+    },
+    {
+      "path": "docs/VERIFICATION_AMENDMENT.json",
+      "bytes": 600,
+      "sha256": "1bea11ab7569d61683a7294161b5d53b44cc026c76bc9a6e9d0240f6a06f798e"
+    },
+    {
+      "path": "docs/VERIFICATION_AMENDMENT.md",
+      "bytes": 3070,
+      "sha256": "579ddb90dab00d27499a6779adfbe50fee3f5f506caae54a218a7b2c3681ca76"
     },
     {
       "path": "LICENSE",
@@ -622,6 +703,56 @@
       "path": "matlab/workflows/extended_data/activation_correspondence.m",
       "bytes": 2206,
       "sha256": "eb285c7fe2fa64667d6dd830fa4c091579f4b9fa2d8042a045ae519fb7fbc6ac"
+    },
+    {
+      "path": "matlab/workflows/extended_data/ed10_temporal_reference.m",
+      "bytes": 12808,
+      "sha256": "dde39e3072201d8c5fd4ecdc7ee7eceab7e39860af47a787a87b12c01d8d76f1"
+    },
+    {
+      "path": "matlab/workflows/extended_data/ed4a_cof_solve.m",
+      "bytes": 3203,
+      "sha256": "3c4e264edc61c9055c8cf903cfc4f5a9ab90017f761405bb4bff4004d71fbae3"
+    },
+    {
+      "path": "matlab/workflows/extended_data/ed4a_estimate_velocity.m",
+      "bytes": 2063,
+      "sha256": "0048c30e9d2011064fe7ad6c0a20aee7c9214d60544a486bb52f7a482b67587b"
+    },
+    {
+      "path": "matlab/workflows/extended_data/ed4a_grid_to_vector.m",
+      "bytes": 113,
+      "sha256": "7fa75d6dd188a12c03f3a051d4c0aa70dcf93ac0a0a5e29f2aa5f4e562fc315f"
+    },
+    {
+      "path": "matlab/workflows/extended_data/ed4a_temporal_example.m",
+      "bytes": 1863,
+      "sha256": "13ebc39c33b566086e7afc6c23a6dbc4adab9e8e26a31bf71840e6709e5035e7"
+    },
+    {
+      "path": "matlab/workflows/extended_data/ed4a_temporal_phase.m",
+      "bytes": 915,
+      "sha256": "808c6a2f8f6f48d0261d9f3b0c3870d76c7f785c229930d8c0927751df661249"
+    },
+    {
+      "path": "matlab/workflows/extended_data/ed4a_vector_to_grid.m",
+      "bytes": 360,
+      "sha256": "6c7ac30aa35065038f7378ba53023694a6edb342e7103b0d718fae51abc973b8"
+    },
+    {
+      "path": "matlab/workflows/extended_data/ed4a_velocity_derivatives.m",
+      "bytes": 1304,
+      "sha256": "851f2af393f2218203e33c4c09276e7c2707aebcbda71888a8d2d86d1f353ffc"
+    },
+    {
+      "path": "matlab/workflows/extended_data/ed7f_participant.m",
+      "bytes": 2378,
+      "sha256": "48eb821ecad3b4a52ce097dfa52c822f62739b9c3a44329db668e6360c797b22"
+    },
+    {
+      "path": "matlab/workflows/extended_data/ed_output_directory.m",
+      "bytes": 563,
+      "sha256": "b35a6946ced08e269a5700d38aa7959ccc02fe259644d07f05ff143c258e084c"
     },
     {
       "path": "matlab/workflows/extended_data/surrogate_cof_solve.m",
@@ -900,8 +1031,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4020,
-      "sha256": "12de2832c974134ddfd891dedf18aa4f372f50b804535171dbc2d8a5047ca538"
+      "bytes": 4590,
+      "sha256": "a2cd529287b4a2b01d2d467764af607e0be44114c4b6f0fa0559b60a20ccfef7"
     },
     {
       "path": "requirements-rnn.txt",
@@ -937,6 +1068,11 @@
       "path": "tests/python/test_estimators.py",
       "bytes": 15307,
       "sha256": "6d670515701701cc0796d4bf094a1c9284aef574b1eef9c346b88353ada3b600"
+    },
+    {
+      "path": "tests/python/test_extended_alignment.py",
+      "bytes": 3712,
+      "sha256": "a912862908e7696a1396ad80de796f98fc4b0e84869fca198073b7ff4be9b3e1"
     },
     {
       "path": "tests/python/test_workflows.py",

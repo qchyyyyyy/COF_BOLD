@@ -1,0 +1,9 @@
+{
+  "participant_files_csv": "/path/to/private/ed7f_participants.csv",
+  "geometry_file": "/path/to/private/geometry.npz",
+  "fig2_maps_file": "/path/to/current/fig2_maps.mat",
+  "cof_group_file": "/path/to/current/tfMRI_WM_LR_numPattern_cohensd_LR_COF.mat",
+  "output_dir": "/path/to/private_outputs/ed7f_correlations",
+  "n_subjects": 1083,
+  "input_sha256": {}
+}

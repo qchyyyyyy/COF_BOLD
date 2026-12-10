@@ -1,4 +1,7 @@
-# Verification
+# Historical v2 verification record
+
+This file records the November v2 preparation. The December v2.1 checks and
+their scope are recorded in [VERIFICATION_AMENDMENT.md](VERIFICATION_AMENDMENT.md).
 
 The release is checked against the original numerical sources and with
 synthetic inputs. Test data are generated in temporary directories.
@@ -47,7 +50,7 @@ MEG workflows start from the archived session-LCMV power/COF inputs. The exact
 historical raw-data producer included uncommitted files whose complete version
 was not frozen; current upstream files are not presented as that old snapshot.
 Other retained provenance gaps include the original simulated Gaussian random
-seed, the exact ED4 example input identity/seed, the frozen ED7c correlation
+seed, the old ED4 example input identity/seed (superseded in current ED4a), the frozen ED7c correlation
 producer and the original local behaviour block-density cache producer.
 These workflows accept the historical inputs explicitly. They do not invent
 replacement inputs or new manuscript results.
@@ -56,7 +59,8 @@ Clinical Fig. 5g uses its frozen historical subject table/order. Original
 ID-less clinical arrays require explicit positional-input opt-in. New arrays
 with IDs are checked exactly. No clinical broad phenotype results are bundled.
 
-Scientific formulas intentionally preserved include the historical motif
-tracking rule, paired ED9 tests and pooled ED4 F-test. Numerical equivalence
+The frozen v2 tests cover historical numerical routines. The v2.1 amendment adds the adopted ED9 paired sign-flip/Holm27 kernel and ED4a temporal-phase descriptive workflow. The retained pooled ED4 F-test is historical only. Numerical equivalence
 on synthetic inputs supports the refactor; it does not resolve the historical
 input-provenance gaps above.
+
+Current-manuscript corrections and new verification are documented in AMENDMENT.md and VERIFICATION_AMENDMENT.md.

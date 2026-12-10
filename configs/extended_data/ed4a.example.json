@@ -1,0 +1,14 @@
+{
+  "signal_file": "/path/to/authorised/example/TC_mesh_r_f_zscore.mat",
+  "coordinate_file": "/path/to/templates/coordinate_cii_v2.mat",
+  "output_dir": "/path/to/private_outputs/ed4a_temporal",
+  "seed": 20261118,
+  "signal_first": 201,
+  "signal_last": 301,
+  "velocity_first": 11,
+  "velocity_last": 90,
+  "rho": 0.0005,
+  "tau": 1e-8,
+  "sigma": 8,
+  "divcurl_sigma": 3
+}

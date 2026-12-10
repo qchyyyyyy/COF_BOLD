@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "version": "2.1.1",
+  "manuscript_title": "Cortex-wide reconfiguration of cortical propagation motifs supports human cognition",
+  "repository": "https://github.com/qchyyyyyy/COF_BOLD",
+  "default_branch": "main",
+  "base_public_commit": "cbda96703a84c19d74606dcc069dcd1ff2801e9f",
+  "source_archive_release": "project01-code-v2.1-plosbiology-20261210",
+  "inputs": {
+    "Manuscript.docx": {
+      "sha256": "4a9eed4a3bc1838145577b21135530b67cb3952f0e3a1fedddecb5360c749ce1",
+      "bytes": 21002713
+    },
+    "Supplementary_Information.docx": {
+      "sha256": "bc093f580c851bf9704e6807c5dc9bad7c0adb13a0efa05fe68c5380c897dae0",
+      "bytes": 704680
+    },
+    "Cover letter.docx": {
+      "sha256": "2d65db551f95c975ece0294266ca4d4984c9c25d3fdd722fa3a42f92db1f80e9",
+      "bytes": 53061
+    }
+  },
+  "scope": "Current default-branch landing page and manuscript correspondence. Scientific source is byte-identical to the verified v2.1 amendment. No manuscript or participant data are included.",
+  "verification_boundary": "Synthetic software tests and source correspondence; no new cohort analysis or independent replication. Historical limitations in the manuscript map remain applicable."
+}

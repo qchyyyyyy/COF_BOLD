@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "python": {
+    "tests": 27,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "matlab": {
+    "status": "passed",
+    "scope": "synthetic software checks only",
+    "ed4_solver_bitwise_parity": true,
+    "ed4_derivative_bitwise_parity": true,
+    "temporal_fft_even_odd_invariants": true,
+    "ed4_example_synthetic_integration": true,
+    "matlab_version": "25.2.0.2998904 (R2025b)"
+  },
+  "matlab_syntax_errors": 0,
+  "ed10_static_warnings_retained": true,
+  "cohort_reruns": false,
+  "model_training": false,
+  "new_cluster_jobs": 0
+}

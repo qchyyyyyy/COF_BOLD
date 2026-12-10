@@ -1,28 +1,28 @@
 # Manuscript-to-code map
 
-This map follows the manuscript saved on 25 November 2026. Paths describe
-analysis purpose; historical figure numbers do not determine code names.
+Aligned to the author-revised PLOS Biology manuscript read on 10 December 2026; its current and previous hashes are recorded in FIGURE_MAP.json. The manuscript title is Cortex-wide reconfiguration of cortical propagation motifs supports human cognition. File presence does not establish complete numerical reproduction. See [AMENDMENT.md](AMENDMENT.md).
 
-| Paper component | Computation | Statistics |
-| --- | --- | --- |
-| Fig. 1: simulations, resting motifs, principal mode | `matlab/workflows/simulations`, `matlab/workflows/rest` | Historical motif summaries; `analysis/spatial` for adopted hierarchy alignment |
-| Fig. 2: task reconfiguration and regional/spatial associations | `matlab/workflows/fmri` | `analysis/task`, `analysis/spatial` |
-| Fig. 3: native MEG and BOLD-like bridge | `matlab/workflows/meg` | `analysis/meg` |
-| Fig. 4: global/local behaviour and descriptive operating groups | `matlab/workflows/behaviour` | `analysis/behaviour`; original descriptive group summaries |
-| Fig. 5; ED11–12: clinical comparisons, quadrants, disorganization, method comparison | `matlab/workflows/clinical` | Ordinary OLS and original group correction; Fig. 5g disorganization trend only |
-| Fig. 6: RNN scaling and perturbations | `python/rnn`, `matlab/workflows/rnn` | `analysis/rnn` |
-| ED4: surrogate comparison | `matlab/workflows/rest`, `matlab/workflows/extended_data` | Original retained tests and summaries |
-| ED7: historical method comparisons | `matlab/workflows/extended_data` | Original retained comparisons, with frozen-input requirements |
-| ED9: between-load spatial contrasts | `matlab/workflows/extended_data` | Original paired participant tests; no new family adjustment |
-| ED10: motif size/order parameter and behaviour | `matlab/workflows/behaviour` | Original adopted models |
+| Figure/panels | Entry points | Status and boundary |
+|---|---|---|
+| Fig. 1 a–d; e; f–i | `matlab/workflows/simulations/simulate_wavefields.m`<br>`matlab/workflows/rest/rest_motif_densities.m`<br>`matlab/workflows/rest/rest_principal_modes.m`<br>`analysis/spatial/inference.py` | existing code / external inputs. Schematic artwork and frozen example fields external; historical Gaussian seed unresolved; principal-mode sign and frozen render input retained. |
+| Fig. 2 all | `matlab/workflows/fmri/fmri_task_metrics.m`<br>`analysis/task/inference.py`<br>`analysis/spatial/prepare_maps.py`<br>`analysis/spatial/inference.py` | existing adopted code. HCP-YA participant/family inputs external; WM BH27, spatial Holm12; no withdrawn decoding. |
+| Fig. 3 all | `matlab/workflows/meg/meg_native_conditions.m`<br>`matlab/workflows/meg/meg_native_group.m`<br>`matlab/workflows/meg/meg_native_trial_curves.m`<br>`matlab/workflows/meg/meg_native_motif_metrics.m`<br>`matlab/workflows/meg/meg_bold_subject.m`<br>`analysis/meg/inference.py` | derivative-start code / raw-producer gap. Starts at archived LCMV power/native velocity derivatives; exact historical raw producer snapshot unavailable; 83 condition, 68 native spatial participants. |
+| Fig. 4 a–d; e; f | `analysis/behaviour/global_associations.py`<br>`matlab/workflows/behaviour/behaviour_group_profiles.m`<br>`analysis/behaviour/prepare_density.py`<br>`analysis/behaviour/local_associations.py` | adopted statistics / frozen-cache dependency. D-044 historical grouping; local block-voxel cache producer not recovered. Existing cache required; no claim of held-out optimum validation. |
+| Fig. 5 all | `matlab/workflows/clinical/clinical_compute.m`<br>`matlab/workflows/clinical/clinical_run.m`<br>`matlab/workflows/clinical/clinical_quadrants.m`<br>`matlab/workflows/clinical/clinical_disorganization_trend.m` | existing adopted code / controlled inputs. Clinical data external. Fig.5g uses frozen original ordering and ordinary OLS; draft Methods now removes unreported omnibus/residual scans. |
+| Fig. 6 all | `python/rnn/train_working_memory.py`<br>`matlab/workflows/rnn/rnn_perturbation_sweep.m`<br>`matlab/workflows/rnn/rnn_hidden_metrics.m`<br>`analysis/rnn/inference.py` | existing code / historical inputs. Training seeds were not recorded; trained weights and embeddings external. Exact final scaling-display lineage remains a historical limitation. |
+| ED1 conceptual illustration | `matlab/workflows/simulations/simulate_wavefields.m` | conceptual / SI derivation. No empirical statistical test; artwork external. |
+| ED2 analytic examples | `matlab/workflows/simulations/simulate_wavefields.m` | existing code / SI theory. Analytical derivation in SI; no claim that one wave mixture validates all neural propagation. |
+| ED3 numerical examples | `matlab/workflows/simulations/simulate_wavefields.m` | existing code / seed gap. Exact historical Gaussian realization unavailable; seeded new simulation is not identical to original. |
+| ED4 a | `matlab/workflows/extended_data/ed4a_temporal_example.m`<br>`matlab/workflows/extended_data/ed4a_temporal_phase.m` | added adopted replacement. One predetermined participant; seed 20261118; LH; 80 interior velocity frames; descriptive histograms, no F-test. |
+| ED4 b–d; e | `matlab/workflows/rest/rest_motif_densities.m`<br>`matlab/workflows/rest/rest_surrogate_metrics.m` | existing code / corrected documentation. b atlas; c/d historical descriptive maps; e 1074 paired participants, 10000 flips, BH16, seed 20260709. Historical d exact image lineage remains separate. |
+| ED5 all | `matlab/workflows/rest/rest_motif_densities.m`<br>`matlab/workflows/rest/rest_motif_metrics.m` | existing historical comparisons. OF/PG/COF input derivatives and template maps external. |
+| ED6 20-state clustering | `matlab/workflows/rest/rest_global_states.m` | existing historical workflow. Frozen clustering/cache required for exact displayed ordering; not recomputed for this package. |
+| ED7 a–e | `matlab/workflows/extended_data/task_condition_statistics.m`<br>`matlab/workflows/extended_data/task_activation_comparison.m`<br>`matlab/workflows/extended_data/task_spatial_statistics.m` | historical / ED7c unresolved. ED7c time_r upstream producer unavailable and retained P/star annotations remain unvalidated; ED7e historical BOLD map is not the matched ED7f map. |
+| ED7 f | `matlab/workflows/extended_data/ed7f_participant.m`<br>`analysis/extended_data/method_maps.py` | added adopted replacement. Current continuous features; 1083 matched participants; signed correlations across 360 parcels. Not historical997, binary features or grid correlations. |
+| ED8 global; spatial | `analysis/task/inference.py`<br>`matlab/workflows/fmri/fmri_task_metrics.m` | existing adopted code. Global family CR1/BH75; spatial effect maps have separate provenance and inference. |
+| ED9 b/d/f; remaining descriptive panels | `analysis/extended_data/reward.py`<br>`analysis/extended_data/reward_core.py`<br>`matlab/workflows/extended_data/task_spatial_statistics.m` | added adopted paired tests / retained descriptive maps. 626 participants, 99999 flips, Holm27, seed 20261153. No family adjustment. Spatial motif t maps and cached629 BOLD d are separate from these global tests. |
+| ED10 all | `matlab/workflows/behaviour/behaviour_run_metric_models.m`<br>`matlab/workflows/behaviour/behaviour_metric_models.m`<br>`matlab/workflows/extended_data/ed10_temporal_reference.m` | adopted PS/OP models; recovered temporal source reference. Historical temporal source section supplied without changing its original data/Box-Cox/covariate-order handling. Its displayed a-d caches and tiny P-value/star provenance remain unresolved. Current caption has no BOLD/FC panel. |
+| ED11 HC-reference quadrants | `matlab/workflows/clinical/clinical_quadrants.m`<br>`matlab/workflows/clinical/clinical_run.m` | existing adopted code. Condition-specific HC10th percentile, strict less-than and pairwise valid observations; data access unresolved separately. |
+| ED12 method comparison | `matlab/workflows/clinical/clinical_load_comparison.m`<br>`matlab/workflows/clinical/clinical_aggregate_pq.m` | existing descriptive code. Aligned historical participant/method arrays; no new test implied by curves. |
 
-The current manuscript still retains the original ED4a pooled F-test values;
-the corresponding historical code is retained. No replacement result or new
-estimator is introduced during packaging.
-
-Excluded analyses include withdrawn decoding, clinical HC3 alternatives,
-clinical broad phenotype/omnibus/residual scans, global behaviour FD diagnostic
-correlations, local quadratic/Box–Cox sensitivities, unadopted MEG time-bin tests
-and comparisons between old and revised significance tables. No empirical
-result files are included. Input arrays needed for historical results remain
-external, with their limitations documented in `VERIFICATION.md`.
+The machine-readable [FIGURE_MAP.json](FIGURE_MAP.json) records all entry paths. Scientific claims and figure values are not expanded by this packaging.

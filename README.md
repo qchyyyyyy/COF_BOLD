@@ -1,9 +1,9 @@
 # Cortical propagation motifs
 
-Computation and statistical analysis for **Brain-wide reconfiguration of
+Computation and statistical analysis for **Cortex-wide reconfiguration of
 cortical propagation motifs supports human cognition**.
 
-This repository follows the manuscript saved on 25 November 2026. Retained
+This repository contains the current manuscript code, including the adopted statistical and extended-data updates prepared for PLOS Biology on 10 December 2026. Retained
 historical results use their original estimators; revised statistics are
 included where adopted in the paper. Code is organized by scientific function,
 independently of the authors' internal experiment folders.
@@ -87,3 +87,7 @@ to cite the associated manuscript.
 代码按计算用途重新组织，文件名与入口函数对应。统计模块不依赖内部实验目录。
 临床部分仅保留论文采用的组间比较、HC 参考四象限和 disorganization 趋势；
 未采用的统计过程、额外表型分析及其结果不在发布版中。
+
+## Manuscript correspondence
+
+See [AMENDMENT.md](docs/AMENDMENT.md) for the adopted ED4a, ED7f and ED9 additions and ED4e configuration. The default branch contains these updates. [CURRENT_SUBMISSION.json](docs/CURRENT_SUBMISSION.json) records the author-supplied manuscript hashes; earlier code remains in Git history. Remaining code/input gaps are listed in the manuscript map.

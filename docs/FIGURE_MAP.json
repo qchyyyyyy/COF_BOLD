@@ -1,0 +1,223 @@
+{
+  "manuscript_title": "Cortex-wide reconfiguration of cortical propagation motifs supports human cognition",
+  "input_manuscript_sha256": "4a9eed4a3bc1838145577b21135530b67cb3952f0e3a1fedddecb5360c749ce1",
+  "target": "Author-revised PLOS Biology submission manuscript, 10 December 2026",
+  "date": "2026-12-10",
+  "entries": [
+    {
+      "figure": "Fig. 1",
+      "panels": "a–d; e; f–i",
+      "code": [
+        "matlab/workflows/simulations/simulate_wavefields.m",
+        "matlab/workflows/rest/rest_motif_densities.m",
+        "matlab/workflows/rest/rest_principal_modes.m",
+        "analysis/spatial/inference.py"
+      ],
+      "status": "existing code / external inputs",
+      "input_boundary": "Schematic artwork and frozen example fields external; historical Gaussian seed unresolved; principal-mode sign and frozen render input retained."
+    },
+    {
+      "figure": "Fig. 2",
+      "panels": "all",
+      "code": [
+        "matlab/workflows/fmri/fmri_task_metrics.m",
+        "analysis/task/inference.py",
+        "analysis/spatial/prepare_maps.py",
+        "analysis/spatial/inference.py"
+      ],
+      "status": "existing adopted code",
+      "input_boundary": "HCP-YA participant/family inputs external; WM BH27, spatial Holm12; no withdrawn decoding."
+    },
+    {
+      "figure": "Fig. 3",
+      "panels": "all",
+      "code": [
+        "matlab/workflows/meg/meg_native_conditions.m",
+        "matlab/workflows/meg/meg_native_group.m",
+        "matlab/workflows/meg/meg_native_trial_curves.m",
+        "matlab/workflows/meg/meg_native_motif_metrics.m",
+        "matlab/workflows/meg/meg_bold_subject.m",
+        "analysis/meg/inference.py"
+      ],
+      "status": "derivative-start code / raw-producer gap",
+      "input_boundary": "Starts at archived LCMV power/native velocity derivatives; exact historical raw producer snapshot unavailable; 83 condition, 68 native spatial participants."
+    },
+    {
+      "figure": "Fig. 4",
+      "panels": "a–d; e; f",
+      "code": [
+        "analysis/behaviour/global_associations.py",
+        "matlab/workflows/behaviour/behaviour_group_profiles.m",
+        "analysis/behaviour/prepare_density.py",
+        "analysis/behaviour/local_associations.py"
+      ],
+      "status": "adopted statistics / frozen-cache dependency",
+      "input_boundary": "D-044 historical grouping; local block-voxel cache producer not recovered. Existing cache required; no claim of held-out optimum validation."
+    },
+    {
+      "figure": "Fig. 5",
+      "panels": "all",
+      "code": [
+        "matlab/workflows/clinical/clinical_compute.m",
+        "matlab/workflows/clinical/clinical_run.m",
+        "matlab/workflows/clinical/clinical_quadrants.m",
+        "matlab/workflows/clinical/clinical_disorganization_trend.m"
+      ],
+      "status": "existing adopted code / controlled inputs",
+      "input_boundary": "Clinical data external. Fig.5g uses frozen original ordering and ordinary OLS; draft Methods now removes unreported omnibus/residual scans."
+    },
+    {
+      "figure": "Fig. 6",
+      "panels": "all",
+      "code": [
+        "python/rnn/train_working_memory.py",
+        "matlab/workflows/rnn/rnn_perturbation_sweep.m",
+        "matlab/workflows/rnn/rnn_hidden_metrics.m",
+        "analysis/rnn/inference.py"
+      ],
+      "status": "existing code / historical inputs",
+      "input_boundary": "Training seeds were not recorded; trained weights and embeddings external. Exact final scaling-display lineage remains a historical limitation."
+    },
+    {
+      "figure": "ED1",
+      "panels": "conceptual illustration",
+      "code": [
+        "matlab/workflows/simulations/simulate_wavefields.m"
+      ],
+      "status": "conceptual / SI derivation",
+      "input_boundary": "No empirical statistical test; artwork external."
+    },
+    {
+      "figure": "ED2",
+      "panels": "analytic examples",
+      "code": [
+        "matlab/workflows/simulations/simulate_wavefields.m"
+      ],
+      "status": "existing code / SI theory",
+      "input_boundary": "Analytical derivation in SI; no claim that one wave mixture validates all neural propagation."
+    },
+    {
+      "figure": "ED3",
+      "panels": "numerical examples",
+      "code": [
+        "matlab/workflows/simulations/simulate_wavefields.m"
+      ],
+      "status": "existing code / seed gap",
+      "input_boundary": "Exact historical Gaussian realization unavailable; seeded new simulation is not identical to original."
+    },
+    {
+      "figure": "ED4",
+      "panels": "a",
+      "code": [
+        "matlab/workflows/extended_data/ed4a_temporal_example.m",
+        "matlab/workflows/extended_data/ed4a_temporal_phase.m"
+      ],
+      "status": "added adopted replacement",
+      "input_boundary": "One predetermined participant; seed 20261118; LH; 80 interior velocity frames; descriptive histograms, no F-test."
+    },
+    {
+      "figure": "ED4",
+      "panels": "b–d; e",
+      "code": [
+        "matlab/workflows/rest/rest_motif_densities.m",
+        "matlab/workflows/rest/rest_surrogate_metrics.m"
+      ],
+      "status": "existing code / corrected documentation",
+      "input_boundary": "b atlas; c/d historical descriptive maps; e 1074 paired participants, 10000 flips, BH16, seed 20260709. Historical d exact image lineage remains separate."
+    },
+    {
+      "figure": "ED5",
+      "panels": "all",
+      "code": [
+        "matlab/workflows/rest/rest_motif_densities.m",
+        "matlab/workflows/rest/rest_motif_metrics.m"
+      ],
+      "status": "existing historical comparisons",
+      "input_boundary": "OF/PG/COF input derivatives and template maps external."
+    },
+    {
+      "figure": "ED6",
+      "panels": "20-state clustering",
+      "code": [
+        "matlab/workflows/rest/rest_global_states.m"
+      ],
+      "status": "existing historical workflow",
+      "input_boundary": "Frozen clustering/cache required for exact displayed ordering; not recomputed for this package."
+    },
+    {
+      "figure": "ED7",
+      "panels": "a–e",
+      "code": [
+        "matlab/workflows/extended_data/task_condition_statistics.m",
+        "matlab/workflows/extended_data/task_activation_comparison.m",
+        "matlab/workflows/extended_data/task_spatial_statistics.m"
+      ],
+      "status": "historical / ED7c unresolved",
+      "input_boundary": "ED7c time_r upstream producer unavailable and retained P/star annotations remain unvalidated; ED7e historical BOLD map is not the matched ED7f map."
+    },
+    {
+      "figure": "ED7",
+      "panels": "f",
+      "code": [
+        "matlab/workflows/extended_data/ed7f_participant.m",
+        "analysis/extended_data/method_maps.py"
+      ],
+      "status": "added adopted replacement",
+      "input_boundary": "Current continuous features; 1083 matched participants; signed correlations across 360 parcels. Not historical997, binary features or grid correlations."
+    },
+    {
+      "figure": "ED8",
+      "panels": "global; spatial",
+      "code": [
+        "analysis/task/inference.py",
+        "matlab/workflows/fmri/fmri_task_metrics.m"
+      ],
+      "status": "existing adopted code",
+      "input_boundary": "Global family CR1/BH75; spatial effect maps have separate provenance and inference."
+    },
+    {
+      "figure": "ED9",
+      "panels": "b/d/f; remaining descriptive panels",
+      "code": [
+        "analysis/extended_data/reward.py",
+        "analysis/extended_data/reward_core.py",
+        "matlab/workflows/extended_data/task_spatial_statistics.m"
+      ],
+      "status": "added adopted paired tests / retained descriptive maps",
+      "input_boundary": "626 participants, 99999 flips, Holm27, seed 20261153. No family adjustment. Spatial motif t maps and cached629 BOLD d are separate from these global tests."
+    },
+    {
+      "figure": "ED10",
+      "panels": "all",
+      "code": [
+        "matlab/workflows/behaviour/behaviour_run_metric_models.m",
+        "matlab/workflows/behaviour/behaviour_metric_models.m",
+        "matlab/workflows/extended_data/ed10_temporal_reference.m"
+      ],
+      "status": "adopted PS/OP models; recovered temporal source reference",
+      "input_boundary": "Historical temporal source section supplied without changing its original data/Box-Cox/covariate-order handling. Its displayed a-d caches and tiny P-value/star provenance remain unresolved. Current caption has no BOLD/FC panel."
+    },
+    {
+      "figure": "ED11",
+      "panels": "HC-reference quadrants",
+      "code": [
+        "matlab/workflows/clinical/clinical_quadrants.m",
+        "matlab/workflows/clinical/clinical_run.m"
+      ],
+      "status": "existing adopted code",
+      "input_boundary": "Condition-specific HC10th percentile, strict less-than and pairwise valid observations; data access unresolved separately."
+    },
+    {
+      "figure": "ED12",
+      "panels": "method comparison",
+      "code": [
+        "matlab/workflows/clinical/clinical_load_comparison.m",
+        "matlab/workflows/clinical/clinical_aggregate_pq.m"
+      ],
+      "status": "existing descriptive code",
+      "input_boundary": "Aligned historical participant/method arrays; no new test implied by curves."
+    }
+  ],
+  "plos_draft_sha256": "4eeb4194fc18b499766fdb77f63db93db41ec257353496afa402878cfce4d2cc",
+  "previous_input_manuscript_sha256": "3f5ab0d77597ecc7e411c4a2eb71a1f897ec3c6de068e7d48d4425273ebb0f9e"
+}

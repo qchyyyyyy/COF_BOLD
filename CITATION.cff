@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the associated manuscript."
-title: "Brain-wide reconfiguration of cortical propagation motifs supports human cognition"
+title: "Cortex-wide reconfiguration of cortical propagation motifs supports human cognition"
 authors:
   - family-names: "Qian"
     given-names: "Chengyuan"
@@ -17,6 +17,7 @@ authors:
   - family-names: "Feng"
     given-names: "Jianfeng"
 type: software
+version: "2.1.1"
 license: "MIT"
 abstract: "Publication code for cortical velocity-field estimation, propagation-motif analysis, behavioural operating-range analysis, schizophrenia regime analysis and recurrent-neural-network analogues."
 keywords:
@@ -28,3 +29,5 @@ keywords:
   - schizophrenia
   - recurrent neural networks
 
+date-released: "2026-12-10"
+repository-code: "https://github.com/qchyyyyyy/COF_BOLD"

@@ -1,0 +1,18 @@
+{
+  "dataRoot": "/path/to/authorised/data",
+  "Site": "HCP-YA",
+  "Experiment": "rfMRI_REST1_LR",
+  "Method": "COF",
+  "filtSigma": 3,
+  "do_zscore": 1,
+  "do_binarize": 1,
+  "n_std": 2,
+  "size_threshold": 10,
+  "nPerm": 10000,
+  "aggregateStats": true,
+  "makeFigure": false,
+  "forceSubjectMetrics": false,
+  "randomSeed": 20260709,
+  "outputDir": "/path/to/private_outputs/ed4e",
+  "subjectMetricDir": "/path/to/authorised/subject_metrics"
+}

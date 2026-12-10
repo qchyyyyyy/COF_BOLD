@@ -1,0 +1,14 @@
+{
+  "data_root": "/path/to/authorised/data",
+  "subject_list_file": "/path/to/current/group/tfMRI_WM_LR_SubList.mat",
+  "events_file": "/path/to/current/group/tfMRI_WM_LR_EVs.mat",
+  "coordinate_file": "/path/to/templates/coordinate_cii_v2.mat",
+  "signal_root": "/path/to/current/tfMRI_WM_LR",
+  "output_root": "/path/to/private_outputs/ed7f_participants",
+  "n_subjects": 1083,
+  "method_order": ["OF", "PG"],
+  "rho": 0.0005,
+  "tau": 1e-8,
+  "sigma": 8,
+  "filtSigma": 3
+}

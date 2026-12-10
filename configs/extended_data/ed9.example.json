@@ -1,0 +1,12 @@
+{
+  "group": "/path/to/authorised/HCP_Development_clean/tfMRI_GUESSING_AP/group",
+  "output_dir": "/path/to/private_outputs/ed9_paired",
+  "n_input": 629,
+  "n_selected": 626,
+  "n_frames": 269,
+  "edge_trim": 10,
+  "seed": 20261153,
+  "permutations": 99999,
+  "bootstrap": 9999,
+  "input_sha256": {}
+}

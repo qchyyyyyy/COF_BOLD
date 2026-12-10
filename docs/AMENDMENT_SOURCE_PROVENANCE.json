@@ -1,0 +1,70 @@
+[
+  {
+    "source": "projects/01_cof_human_fMRI/reproduction/cortical-propagation-motifs/archive/ed4_source_references/temporal_solver/extract_velocity_field_hilbert.m",
+    "source_sha256": "64f0776a3027b1f7fb1521613cd19288e51e9cfc02e5d7c21814cee9415e8ead",
+    "destination": "matlab/workflows/extended_data/ed4a_estimate_velocity.m",
+    "changes": "Function names only; numerical statements unchanged."
+  },
+  {
+    "source": "projects/01_cof_human_fMRI/reproduction/cortical-propagation-motifs/archive/ed4_source_references/temporal_solver/velocity_field_multidim_ell2.m",
+    "source_sha256": "4627a7c0256b22657111cbbe207bede3c6299956163883efb7fb10581f4da7b6",
+    "destination": "matlab/workflows/extended_data/ed4a_cof_solve.m",
+    "changes": "Function names only; numerical statements unchanged."
+  },
+  {
+    "source": "projects/01_cof_human_fMRI/reproduction/cortical-propagation-motifs/archive/ed4_source_references/temporal_solver/map2vec.m",
+    "source_sha256": "dd9caf2052ff69d1277cfb93ffdbb6522591c7834afeb44235bd662aabeec75d",
+    "destination": "matlab/workflows/extended_data/ed4a_grid_to_vector.m",
+    "changes": "Function names only; numerical statements unchanged."
+  },
+  {
+    "source": "projects/01_cof_human_fMRI/reproduction/cortical-propagation-motifs/archive/ed4_source_references/temporal_solver/vec2map.m",
+    "source_sha256": "12d91fa9c05d88fe69e9cbb8a6ad650cc1b1fed242789fe521e7a60bf82ee03c",
+    "destination": "matlab/workflows/extended_data/ed4a_vector_to_grid.m",
+    "changes": "Function names only; numerical statements unchanged."
+  },
+  {
+    "source": "projects/01_cof_human_fMRI/reproduction/cortical-propagation-motifs/archive/ed4_source_references/temporal_solver/calc_DivCurl.m",
+    "source_sha256": "30fc268d2970cfa3a21b368c8af54713c6f1a4535b5e6e4ef9b684dad3ca333e",
+    "destination": "matlab/workflows/extended_data/ed4a_velocity_derivatives.m",
+    "changes": "Function names only; numerical statements unchanged."
+  },
+  {
+    "source": "projects/01_cof_human_fMRI/experiments/P01-EXP-021/code/temporal_phase_surrogate.m",
+    "source_sha256": "e1a4346e5d8fcb708c0789e06b22b6c84adc2e43c8a8b89302e135220b250050",
+    "destination": "matlab/workflows/extended_data/ed4a_temporal_phase.m",
+    "changes": "Function name only; temporal FFT, seed, DC/Nyquist and Hermitian symmetry unchanged."
+  },
+  {
+    "source": "projects/01_cof_human_fMRI/experiments/P01-EXP-032/core.py",
+    "source_sha256": "eebe7df4be8e419af8b39aac4ad1a37e4b041a970254b039ebfcae6634e0df30",
+    "destination": "analysis/extended_data/reward_core.py",
+    "changes": "Keep holm/paired bodies verbatim; omit unadopted independent-Welch sensitivity."
+  },
+  {
+    "source": "projects/01_cof_human_fMRI/experiments/P01-EXP-032/run.py",
+    "source_sha256": "7667f6f171da67c241b8610372a8c458edad239f8040cfffaeeb1f03141894a0",
+    "changes": "Source for the portable adopted-panel entry point; see AMENDMENT.md."
+  },
+  {
+    "source": "projects/01_cof_human_fMRI/experiments/P01-EXP-030/versions/ed7f_current_methods_20261125/recompute_participant.m",
+    "source_sha256": "e0e18c800e8f3cbda540c67cca96a2589c74dd82eb6d2702af02d31b6a433202",
+    "changes": "Source for the portable adopted-panel entry point; see AMENDMENT.md."
+  },
+  {
+    "source": "projects/01_cof_human_fMRI/experiments/P01-EXP-030/versions/ed7f_current_methods_20261125/aggregate.py",
+    "source_sha256": "1e74a5732ce62d784af7dcee42532170477974712277289627831045b6df018c",
+    "changes": "Source for the portable adopted-panel entry point; see AMENDMENT.md."
+  },
+  {
+    "source": "projects/01_cof_human_fMRI/experiments/P01-EXP-021/code/export_ed4_temporal.m",
+    "source_sha256": "2e3ef5d9c3f48635f8c6b2948b2295d6212fec61b57f8aca83c3449bfe735afd",
+    "changes": "Source for the portable adopted-panel entry point; see AMENDMENT.md."
+  },
+  {
+    "source": "historical/code_sup/fig3_behavioral_operating_range/correlate_with_behaviour.m",
+    "source_sha256": "3db12e24fe48dc81fc75d759b828ddb6ceb5970287f317a9da29f8fe08276f5d",
+    "destination": "matlab/workflows/extended_data/ed10_temporal_reference.m",
+    "changes": "Retain temporal section through the first section boundary before voxelwise analysis. Add reference-only header. No numeric or plotting statement changed."
+  }
+]

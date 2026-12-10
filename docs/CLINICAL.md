@@ -73,9 +73,7 @@ cannot be independently verified from values alone.
   already share the retained participant order. No additional test is fitted.
 
 The broad phenotype scans, regime omnibus/targeted tests, normative residual
-correlations, HC3 fits and exploratory clinical exports are absent. Current
-Methods prose still mentions some of these wider analyses; repository scope
-follows the adopted Results and figure outputs, as requested by the authors.
+correlations, HC3 fits and exploratory clinical exports are absent. The PLOS Biology draft Methods has been aligned to the adopted Fig. 5g ordinary OLS trend; unreported omnibus and normative-residual descriptions are removed.
 Historical participant inputs are restricted and are not redistributed here.
 Archived input values remain unchanged. Fresh computation fails on missing
 scans instead of silently creating zero-filled participant rows; it does not

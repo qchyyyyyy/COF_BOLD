@@ -43,3 +43,7 @@ For each optional MEG spatial branch, `participant_files_csv` has unique `subjec
 **RNN.** Scaling MAT arrays have time × trial × condition × model axes, with conditions fixation, 0-back, 2-back. D and C are averaged; time/trials are averaged within model; the paired contrast is 2-back minus 0-back. Model files and their shapes are listed explicitly in the JSON. The perturbation CSV uses `subject` as model identity and `trial_index,method,severity,fraction,repeat` as repeat/setting identifiers. Required measures are `accuracy,PQ_DC_mean,PS_DC_mean` plus their `clean_` and `delta_` values for input-consistency checks. Repeats are averaged within trial, then trials within model/setting. Each model receives equal total weight. Curvature models include method intercepts and model-clustered CR1 covariance with t(G−1), plus a 2,000-draw model bootstrap. Outputs contain only scaling and curvature inference and coverage counts.
 
 Clinical and descriptive MATLAB workflows are documented separately. No SCZ result, clinical HC3 alternative, old experiment-comparison report, or empirical result fixture is distributed in this package.
+
+## Adopted extended-data additions
+
+ED4e already uses `rest_surrogate_metrics` (10000 paired flips, BH16). ED9 uses `python -m analysis.extended_data.reward --config ...` (99999 flips, Holm27). ED7f uses the descriptive `analysis.extended_data.method_maps` module. See AMENDMENT.md for inputs, seeds and boundaries.
